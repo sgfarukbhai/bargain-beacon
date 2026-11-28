@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="A Black Friday deal finder with 47 verified deals from Amazon, Walmart, Best Buy, Target and more. Every price checked 28 Nov 2026, with an honest verdict on whether each one is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">BLACK FRIDAY · 27–30 NOV 2026</p>
+  <h1>🔦 Bargain Beacon</h1>
+  <p class="tagline">Real Black Friday deals, checked today — with an honest verdict on each one.</p>
+  <p id="stats" class="stats"></p>
+  <p id="checked-line" class="checked"></p>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filters">
+    <input id="search" type="search" placeholder="Search a product, store or category…" aria-label="Search deals">
+    <label>Category <select id="category" aria-label="Filter by category"></select></label>
+    <label>Store <select id="store" aria-label="Filter by store"></select></label>
+    <label>At least <select id="discount" aria-label="Minimum discount">
+      <option value="0">any discount</option>
+      <option value="20">20% off</option>
+      <option value="30">30% off</option>
+      <option value="40">40% off</option>
+      <option value="50">50% off</option>
+    </select></label>
+    <label>Sort <select id="sort" aria-label="Sort deals">
+      <option value="best">Best deal first</option>
+      <option value="discount">Biggest % off</option>
+      <option value="saved">Most dollars saved</option>
+      <option value="price-low">Lowest price</option>
+      <option value="price-high">Highest price</option>
+    </select></label>
+    <label class="check"><input id="newlows" type="checkbox"> New lows only</label>
+    <button id="clear" type="button">Clear filters</button>
+  </section>
+
+  <p id="count" class="count" aria-live="polite"></p>
+  <section id="results" class="grid" aria-label="Deals"></section>
+  <section id="detail" aria-label="Deal detail"></section>
+
+  <section class="how">
+    <h2>How we check a deal</h2>
+    <ol>
+      <li><strong>Read the price at the store</strong> or in a deals roundup that names the store — never from memory, never guessed.</li>
+      <li><strong>Check the maths:</strong> the discount shown is always (usual − sale) ÷ usual, from the two prices printed.</li>
+      <li><strong>Give an honest verdict:</strong> NEW LOW (the source calls it the lowest yet), STRONG DEAL (half price or better), GOOD DEAL (30%+), FAIR DEAL (15%+), or SMALL CUT (under 15% — buy it for the product, not the discount).</li>
+      <li><strong>Show the source and the check time</strong> on every deal, so you can verify it yourself.</li>
+    </ol>
+    <p>Prices move fast on Black Friday and deals sell out. Always confirm the price at the store before you pay. Sale ends: Best Buy doorbusters Sat 28 Nov · Walmart &amp; Target Sun 29 Nov · Amazon &amp; Cyber Monday Mon 30 Nov.</p>
+  </section>
+
+  <section class="sources">
+    <h2>Sources</h2>
+    <p>Every deal on this board was read from one of these, 27–28 Nov 2026:</p>
+    <ul>
+      <li>The Shortcut — “Black Friday deals 2026” (prices checked Fri 27 Nov afternoon)</li>
+      <li>Benzinga via TradingView — “Black Friday 2026 Tech Deals” (27 Nov)</li>
+      <li>iClarified — “Black Friday 2026 Is Here: The Best Deals Right Now” (27 Nov)</li>
+      <li>MacRumors — “Target's Early Black Friday Event” (18 Nov)</li>
+      <li>Hunt4Freebies — “Best Black Friday Deals 2026, Live List” (updated 28 Nov)</li>
+      <li>Tom's Guide — Black Friday streaming deals (23 Nov)</li>
+      <li>BuyVia — Black Friday Amazon home &amp; kitchen deals (26 Nov)</li>
+      <li>TrendThread — Black Friday deals diary (27 Nov)</li>
+    </ul>
+    <p class="fine">Bargain Beacon is an independent deal finder. It is not affiliated with Amazon, Walmart, Best Buy, Target, Kohl's, Bass Pro Shops, Paramount+ or Apple, and it earns nothing from the links on this page. Store links go to the store's own page for that product.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Bargain Beacon · Black Friday 2026 · Built by SG Faruk Bhai</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
